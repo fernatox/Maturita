@@ -11,7 +11,7 @@ import java.nio.file.Path;
 import java.util.List;
 
 public class MainController {
-    OrderList orderList = new OrderList();
+    private OrderList orderList = new OrderList();
     MainForm mf;
 
 
@@ -21,9 +21,12 @@ public class MainController {
 
 
     public void scanFile() {
+        /*
         JFileChooser jfc = new JFileChooser();
         jfc.showOpenDialog(null);
         Path path = jfc.getSelectedFile().toPath();
+        */
+        Path path = Path.of("C:\\Users\\sestdo.OAZN\\IdeaProjects\\Maturita\\src\\CSV\\vlakno_4_objednavky_eshop_opraveno.csv");
         try{
             List<String> lines = Files.readAllLines(path);
             boolean firstLine = true;
@@ -41,5 +44,9 @@ public class MainController {
 
     public void updateTable() {
         mf.updateTable(orderList.getOrderList());
+    }
+
+    public void printList() {
+        System.out.println(orderList);
     }
 }

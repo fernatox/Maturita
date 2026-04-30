@@ -51,14 +51,17 @@ public class MainForm extends JFrame {
         };
         DefaultTableModel modelTabulky = new DefaultTableModel(collumns, 0);
          */
-        JTable tabulka = new JTable(modelTabulky);
+        orderTable = new JTable(modelTabulky);
 
     }
 
     public void updateTable(List<Order> list) {
-        modelTabulky.setRowCount(0);
+        //modelTabulky.setRowCount(0);
         for (Order o : list) {
             modelTabulky.addRow(new Object[]{o.getId(), o.getDatum(), o.getZakaznik(), o.getProdukt(), o.getKategorie(), o.getPocet(), o.getCenaZaKus(), o.getStav()});
         }
+        System.out.println("table updated");
+        System.out.println("row count: " + modelTabulky.getRowCount());
+        mc.printList();
     }
 }

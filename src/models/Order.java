@@ -57,4 +57,18 @@ public class Order {
     public String getStav() {
         return stav;
     }
+
+    @Override
+    public String toString() {
+        return "Order{" +
+                "id=" + id +
+                ", datum=" + datum +
+                ", zakaznik='" + zakaznik + '\'' +
+                ", produkt='" + produkt + '\'' +
+                ", kategorie='" + kategorie + '\'' +
+                ", pocet=" + pocet +
+                ", cenaZaKus=" + cenaZaKus +
+                ", stav='" + stav + '\'' +
+                '}';
+    }
 }

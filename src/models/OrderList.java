@@ -17,4 +17,13 @@ public class OrderList {
     public ArrayList<Order> getOrderList() {
         return orderList;
     }
+
+    @Override
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
+        for (Order o : orderList) {
+            sb.append(o);
+        }
+        return sb.toString();
+    }
 }
