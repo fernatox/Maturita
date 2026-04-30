@@ -24,4 +24,37 @@ public class Order {
         this.cenaZaKus = Integer.parseInt(splitter[6]);
         this.stav = splitter[7];
     }
+
+
+    public int getId() {
+        return id;
+    }
+
+    public LocalDate getDatum() {
+        return datum;
+    }
+
+    public String getZakaznik() {
+        return zakaznik;
+    }
+
+    public String getProdukt() {
+        return produkt;
+    }
+
+    public String getKategorie() {
+        return kategorie;
+    }
+
+    public int getPocet() {
+        return pocet;
+    }
+
+    public int getCenaZaKus() {
+        return cenaZaKus;
+    }
+
+    public String getStav() {
+        return stav;
+    }
 }

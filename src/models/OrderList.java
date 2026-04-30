@@ -13,4 +13,8 @@ public class OrderList {
     public void add(Order order) {
         orderList.add(order);
     }
+
+    public ArrayList<Order> getOrderList() {
+        return orderList;
+    }
 }
